@@ -1,0 +1,26 @@
+Column_name,Column_type,Data_type,Description
+CustomerID,Identifier,string,Identifiant unique du compte client.
+SnapshotDate,Metadata,date,Date de capture mensuelle de l'état de l'abonnement (YYYY-MM-01).
+AccountAge,Feature,integer,Ancienneté du compte en mois à la date du snapshot.
+MonthlyCharges,Feature,float,Montant facturé mensuellement au client (en euros).
+TotalCharges,Feature,float,Montant cumulé facturé au client depuis l'ouverture du compte (en euros).
+SubscriptionType,Feature,string,"Formule d'abonnement active (Basic, Standard ou Premium)."
+PaymentMethod,Feature,string,Moyen de paiement enregistré par le client.
+PaperlessBilling,Feature,string,Indique si la facturation dématérialisée est activée (Yes / No).
+ContentType,Feature,string,"Type de contenu majoritairement consommé (Movies, TV Shows ou Both)."
+MultiDeviceAccess,Feature,string,Accès simultané sur plusieurs appareils activé (Yes / No).
+DeviceRegistered,Feature,string,"Appareil principal enregistré (TV, Mobile, Tablet ou Computer)."
+ViewingHoursPerWeek,Feature,float,Nombre moyen d'heures de visionnage par semaine sur les 30 derniers jours.
+AverageViewingDuration,Feature,float,Durée moyenne d'une session de visionnage (en minutes).
+ContentDownloadsPerMonth,Feature,integer,Nombre de téléchargements hors-ligne sur le dernier mois.
+GenrePreference,Feature,string,Genre de contenu favori du client.
+UserRating,Feature,float,Note moyenne donnée au service par le client (1 à 5). Vide si non renseignée.
+SupportTicketsPerMonth,Feature,integer,Nombre de tickets ouverts au support client sur le dernier mois.
+LastMonthSupportWaitMin,Feature,float,"Temps moyen d'attente avant première réponse du support (en minutes, renseigné si au moins 1 ticket)."
+Gender,Feature,string,Genre déclaré par l'utilisateur (Male / Female).
+WatchlistSize,Feature,float,Nombre de titres dans la liste de suivi (watchlist) du client.
+ParentalControl,Feature,string,Contrôle parental activé (Yes / No).
+SubtitlesEnabled,Feature,string,Sous-titres activés par défaut (Yes / No).
+RetentionCampaign,Feature,string,"Statut de participation au pilote marketing de rétention (Control, Treatment ou Not_Included)."
+BillingSyncFlag,Feature,string,Code statut interne issu de la table de clôture comptable mensuelle (valeurs S0 à S3).
+Churn,Target,integer,"Variable cible (train.csv uniquement) : 1 si le client résilie le mois suivant, 0 sinon."
